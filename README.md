@@ -2,7 +2,7 @@
 
 A secure full-stack user authentication and route protection system built with Node.js, Express, MySQL, bcrypt, and JSON Web Tokens (JWT).
 
-- **GitHub Repository:** https://github.com
+- **GitHub Repository:https://github.com/Soniya1239/task3-auth-system
 
 ## Tech Stack
 - **Frontend:** HTML5, CSS3, Vanilla JavaScript
