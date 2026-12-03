@@ -1,0 +1,10 @@
+CREATE DATABASE IF NOT EXISTS secure_gate_db;
+USE secure_gate_db;
+
+CREATE TABLE IF NOT EXISTS accounts (
+  account_id INT AUTO_INCREMENT PRIMARY KEY,
+  full_name VARCHAR(100) NOT NULL,
+  user_email VARCHAR(120) NOT NULL UNIQUE,
+  hashed_pass VARCHAR(255) NOT NULL,
+  joined_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

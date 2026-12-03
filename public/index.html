@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SecureGate | Member Access</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="split-card" id="gateWrapper">
+    <div class="brand-side">
+      <h1>Secure<span>Gate</span></h1>
+      <p>Protected workspace powered by bcrypt encryption and JWT session verification.</p>
+    </div>
+
+    <div class="form-side">
+      <div id="noticeBanner" class="banner hidden"></div>
+
+      <!-- Sign In Box -->
+      <form id="signinBox">
+        <h2>Member Sign In</h2>
+        <label>Email</label>
+        <input type="email" id="inEmail" placeholder="name@domain.com" required>
+        <label>Password</label>
+        <input type="password" id="inPass" placeholder="••••••••" required>
+        <button type="submit" class="primary-btn">Access Dashboard</button>
+        <p class="toggle-text">New here? <a href="#" onclick="toggleView('signup')">Create an account</a></p>
+      </form>
+
+      <!-- Sign Up Box -->
+      <form id="signupBox" class="hidden">
+        <h2>Register Account</h2>
+        <label>Full Name</label>
+        <input type="text" id="upName" placeholder="Your Full Name" required>
+        <label>Email</label>
+        <input type="email" id="upEmail" placeholder="name@domain.com" required>
+        <label>Password (6+ characters)</label>
+        <input type="password" id="upPass" placeholder="Create password" required>
+        <button type="submit" class="primary-btn">Sign Up</button>
+        <p class="toggle-text">Already registered? <a href="#" onclick="toggleView('signin')">Sign in here</a></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Protected Member Dashboard -->
+  <div class="member-panel hidden" id="memberPanel">
+    <div class="panel-top">
+      <h2 id="memberGreeting">Member Dashboard</h2>
+      <button class="logout-btn" onclick="signOut()">Sign Out</button>
+    </div>
+    <p><strong>Account ID:</strong> <span id="accId"></span></p>
+    <p><strong>Registered Email:</strong> <span id="accEmail"></span></p>
+    <div class="verified-box" id="protectedNotice"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
